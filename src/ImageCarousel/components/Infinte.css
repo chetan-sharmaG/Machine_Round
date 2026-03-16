@@ -1,0 +1,47 @@
+.carousel{
+    width: 800;
+    overflow: hidden;
+    position: relative;
+}
+
+.carosel-track{
+    display: flex;
+    transition: transform 0.3s ease;
+}
+.carousal-image{
+    min-width: 100%;
+    object-fit: cover;
+}
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  font-size: 32px;
+  padding: 8px 14px;
+  cursor: pointer;
+  border-radius: 4px;
+  z-index: 1;
+}
+
+.carousel-btn.left  { left: 10px; }
+.carousel-btn.right { right: 10px; }
+.dots {
+    display: flex;
+    justify-content: center;
+    gap:10px
+}
+.dot{
+    width: 10px;
+    height: 10px;
+    border: 1px solid ;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background .2s;
+
+}
+.active-image{
+    background-color: black;
+}

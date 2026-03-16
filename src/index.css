@@ -1,0 +1,40 @@
+*{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+table {
+  border-collapse: collapse;
+   /* Merges adjacent borders into a single border */
+  width: 50%;
+  margin: auto;
+}
+
+th, td {
+  border: 1px solid black; /* Sets the border for header and data cells */
+  padding: 8px; /* Adds space between content and border */
+  text-align: center;
+}
+
+.grid-container{
+  display: grid;
+  margin: auto;
+  gap: 10px;
+  width: max-content;
+  grid-template-columns: repeat(3,3fr);
+}
+.card{
+  height: 300px;
+  width: 300px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.29);
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+/* img{
+  /* width: 100%; */
+  height: 50%;
+  object-fit: contain;
+} */

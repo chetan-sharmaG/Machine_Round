@@ -1,0 +1,27 @@
+.carousel{
+    width: 800px;
+    overflow: hidden;
+}
+.carousel-tracker{
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}   
+/* img{
+    width: 800px;
+} */
+
+.dot-container{
+    display: flex;
+    justify-content: center;
+    gap:10px;
+}
+.dot{
+    width: 10px;
+    height: 10px;
+    border: 1px solid;
+    border-radius: 50px;
+    margin-top: 10px;
+}
+.active{
+    background-color: red;
+}
